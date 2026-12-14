@@ -7,7 +7,7 @@ clock, no randomness, no input.
 """
 import os
 
-ENTRY = "I'm at 3% because you watched Maya's 'typing...' for 11 minutes; she sent 'ok.'"
+ENTRY = "I'm at 3% because you tracked your dumplings for 40 minutes like they owed you money."
 
 def check_entry(text: str) -> str:
     """Guard the brief's hard limits before anything reaches /output."""
